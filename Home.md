@@ -8,7 +8,7 @@
 
 * Язык проекта: Java 11.
 * Список участников:
-  * [Данилов Артём](https://github.com/Pamr0ck)
+  * [Данилов Артем](https://github.com/Pamr0ck)
   * [Перелыгин Дмитрий](https://github.com/FireRalin)
   * [Почаев Никита](https://github.com/po4yka)
   * [Пушпышев Антон](https://github.com/Mikuro)
