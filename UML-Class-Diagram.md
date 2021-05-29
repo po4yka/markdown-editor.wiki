@@ -1,1 +1,1 @@
-![UML Class Diagram](https://vk.com/doc139048410_599085212?hash=85beff8445393055c7&dl=6b52ea57a9d1eb7f5b)
+![UML Class Diagram](https://psv4.userapi.com/c534536/u139048410/docs/d15/e0db6bf032f7/Package_markdowneditor.png?extra=o7cj-msn2qvY-jm66INRaX3bJZdnlCvFCgRZce1ucd66oN8wTGBbLVjMi-gZMwzhTiORw_UvIEJpzofSpZR8QlytrFhI8NdKM2FF8SRJXqEF1ejR3fDdwgCvB7qw1frJWDIWFsSczb0kc1AxAxP-auXQ)
